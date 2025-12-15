@@ -1,0 +1,12 @@
+pdfplumber
+pdf2image
+pytesseract
+transformers
+sentence-transformers
+accelerate
+rapidfuzz
+pandas
+gradio
+python-magic
+poppler-utils
+tesseract-ocr
